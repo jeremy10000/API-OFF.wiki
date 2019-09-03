@@ -1,1 +1,25 @@
-Documentation
+# Documentation
+
+The program contains two classes.
+
+class Application: This class displays the menus and makes requests on API (OpenFoodFacts).
+
+class MyDatabase: This class performs requests in the database.
+
+***
+
+Methods (class Application)
+
+***
+
+Methods (class MyDatabase)
+
+first_connection : When the application is launched, you connect to the database. If the database does not exist, it is created.
+
+create_database : Creation of the database with the file : script.sql.
+
+
+
+
+
+
