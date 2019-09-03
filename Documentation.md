@@ -8,6 +8,19 @@ class MyDatabase: This class performs requests in the database.
 
 ## Methods (class Application)
 
+start_menu :
+
+category_menu :
+
+select_product_menu :
+
+save_menu :
+
+save_product_menu :
+
+my_requests :
+
+
 ***
 
 ## Methods (class MyDatabase)
