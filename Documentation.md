@@ -29,21 +29,21 @@ first_connection : When the application is launched, you connect to the database
 
 create_database : Creation of the database with the file : script.sql.
 
-insert_category :
+insert_category : Insert the category names in the database.
 
-insert_food :
+insert_food : Insert the products (name, description, category, store, url, nutrition_grade) into the database.
 
-show_categories :
+show_categories : Search the categories registered in the database.
 
-show_products :
+show_products : Search the products registered in the database.
 
-select_by_nutriscore :
+select_by_nutriscore : Search the registered products according to their nutriscore in the database.
 
-proposition :
+proposition : To offer the user an equivalent or better product.
 
-save :
+save : Register the proposed product.
 
-show_new_products :
+show_new_products : Search for products registered by the user.
 
  
 
