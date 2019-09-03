@@ -1,3 +1,5 @@
+# Documentation
+
 The program contains two classes.
 
 class Application: This class displays the menus and makes requests on API (OpenFoodFacts).
