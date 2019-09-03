@@ -18,7 +18,23 @@ first_connection : When the application is launched, you connect to the database
 
 create_database : Creation of the database with the file : script.sql.
 
+insert_category :
 
+insert_food :
+
+show_categories :
+
+show_products :
+
+select_by_nutriscore :
+
+proposition :
+
+save :
+
+show_new_products :
+
+ 
 
 
 
