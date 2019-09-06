@@ -74,7 +74,7 @@ select_by_nutriscore : Search the registered products according to their nutrisc
 
 ***
 
-### class RequestsApi
+### RequestsApi
 
 my_requests : Make requests on the API (Open food facts)
 
